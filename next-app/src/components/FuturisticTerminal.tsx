@@ -162,7 +162,7 @@ const COMMANDS: Record<string, string> = {
   Email     : samebenezer718@gmail.com
   Location  : Coimbatore, Tamil Nadu, India
   GitHub    : github.com/samebenezer-p
-  LinkedIn  : linkedin.com/in/samebenezer
+  LinkedIn  : linkedin.com/in/samebenezerp
   LeetCode  : leetcode.com/u/samebenezer
   HackerRank: hackerrank.com/samebenezer2005`,
 };

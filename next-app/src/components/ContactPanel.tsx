@@ -6,7 +6,7 @@ import { Mail, Phone, MapPin, GitBranch, Link2, Share2, Code2, Shield, Send, Che
 
 const CONTACTS = [
   { label: "Email", value: "samebenezer718@gmail.com", icon: <Mail className="w-4 h-4" />, href: "mailto:samebenezer718@gmail.com", color: "#00E5FF" },
-  { label: "LinkedIn", value: "linkedin.com/in/samebenezer", icon: <Link2 className="w-4 h-4" />, href: "https://linkedin.com/in/samebenezer", color: "#0A66C2" },
+  { label: "LinkedIn", value: "linkedin.com/in/samebenezerp", icon: <Link2 className="w-4 h-4" />, href: "https://www.linkedin.com/in/samebenezerp/", color: "#0A66C2" },
   { label: "GitHub", value: "github.com/samebenezer-p", icon: <GitBranch className="w-4 h-4" />, href: "https://github.com/samebenezer-p", color: "#A855F7" },
   { label: "Location", value: "Tirunelveli, Tamil Nadu, India", icon: <MapPin className="w-4 h-4" />, href: "#", color: "#FFC107" },
 ];

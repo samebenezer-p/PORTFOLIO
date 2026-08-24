@@ -13,7 +13,7 @@ const KNOWLEDGE: Record<string, string> = {
   github: "Sam's GitHub repository contains 12 active archives with 847 commits this year. Pinned highlights include CareerForge, AutoTheftReporter, and OnlineQuizApp.\nGitHub Profile: github.com/samebenezer-p",
   leetcode: "Sam is highly active on LeetCode under the alias @SamEbenezer:\n📈 312 Problems Solved (185 Easy, 110 Medium, 17 Hard)\n🔥 Max Streak: 14 Days\n⭐ Global Rank: Top 8.4%\n🏆 Contest Rating: 1582",
   hackerrank: "Sam holds an elite rank of Top 5% on HackerRank:\n🏅 Gold Badges: Java, SQL, Problem Solving\n📜 Verified Certifications: Software Engineer (Basic), SQL (Advanced), Java (Basic)",
-  contact: "You can establish communication with Sam via:\n\n📧 Email: samebenezer718@gmail.com\n💼 LinkedIn: linkedin.com/in/samebenezer\n🐙 GitHub: github.com/samebenezer-p\n📍 Location: Coimbatore, Tamil Nadu, India\n\nOr submit a payload via the secure contact form below!",
+  contact: "You can establish communication with Sam via:\n\n📧 Email: samebenezer718@gmail.com\n💼 LinkedIn: linkedin.com/in/samebenezerp\n🐙 GitHub: github.com/samebenezer-p\n📍 Location: Coimbatore, Tamil Nadu, India\n\nOr submit a payload via the secure contact form below!",
   resume: "Sam's resume is prepared for download in the Hero section. It covers B.Tech CSE (KITS), core skills in Java/Python/SQL, and verified projects (CareerForge, Automated Theft Reporter). If you need a copy emailed, type your request here or email samebenezer718@gmail.com."
 };
 

@@ -12,7 +12,7 @@ export default function JsonLd() {
         "url": "https://samebenezer.dev",
         "sameAs": [
           "https://github.com/samebenezer-p",
-          "https://linkedin.com/in/samebenezer"
+          "https://www.linkedin.com/in/samebenezerp/"
         ],
         "knowsAbout": [
           "Java Development",
