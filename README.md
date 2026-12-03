@@ -48,7 +48,7 @@ The repository features a dual-architectural design:
 ## 📂 Project Structure
 
 ```directory
-OG-PORTFOLIO/
+PORTFOLIO/
 ├── index.html                   # Static Landing Entry File (Boot Sequence)
 ├── SAM_EBENEZER_P_Resume_.pdf   # Official Developer Resume
 ├── css/                         # Static Stylesheet Directory
@@ -83,7 +83,7 @@ OG-PORTFOLIO/
 ## ⚙️ Getting Started
 
 ### 1. Running the Static Portal
-Simply open the root [index.html](file:///e:/OG-PORTFOLIO/index.html) file directly in any modern web browser, or run a local static server:
+Simply open the root [`index.html`](index.html) file directly in any modern web browser, or run a local static server:
 ```bash
 # Using Python's built-in server at root
 python -m http.server 8000
@@ -114,7 +114,7 @@ npm run build
 
 ## 🔄 CI/CD Pipeline
 
-The project uses GitHub Actions for continuous quality integration (configured in [.github/workflows/deploy.yml](file:///e:/OG-PORTFOLIO/next-app/.github/workflows/deploy.yml)). On pushing to `main` or `master` branches, the runner:
+The project uses GitHub Actions for continuous quality integration (configured in [`.github/workflows/deploy.yml`](next-app/.github/workflows/deploy.yml)). On pushing to `main` or `master` branches, the runner:
 1. Provisions a clean **Node.js 20** container.
 2. Installs workspace dependencies securely (`npm ci`).
 3. Executes ESLint rules check (`npm run lint`).
@@ -133,7 +133,7 @@ The project uses GitHub Actions for continuous quality integration (configured i
 
 ## 🔖 Badges
 
-![CI Quality Gate](https://img.shields.io/github/actions/workflow/status/samebenezer-p/OG-PORTFOLIO/ci.yml?label=CI%20Quality%20Gate&style=flat-square&color=00E5FF)
+![CI Quality Gate](https://img.shields.io/github/actions/workflow/status/samebenezer-p/PORTFOLIO/deploy.yml?label=CI%20Quality%20Gate&style=flat-square&color=00E5FF)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)
 ![Next.js](https://img.shields.io/badge/Next.js-16.2-black?style=flat-square&logo=next.js)
 ![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square&logo=react)
@@ -144,25 +144,20 @@ The project uses GitHub Actions for continuous quality integration (configured i
 
 ## 🔗 Links
 
-> **Note:** Some inline links in earlier sections of this README use `file://` prefixes (e.g., `file:///e:/OG-PORTFOLIO/index.html`). These were editor-generated and only work locally. The correct relative path is simply [`index.html`](index.html). Consider those older inline links **deprecated in favor of this section**.
-
 | Resource | Path / URL |
 |---|---|
+| Live Portfolio (Vercel) | [https://portfolio-marvel-sam.vercel.app](https://portfolio-marvel-sam.vercel.app) |
 | Static Landing Portal | [`index.html`](index.html) |
 | Next.js App Root | [`next-app/`](next-app/) |
 | Resume PDF | [`SAM_EBENEZER_P_Resume_.pdf`](SAM_EBENEZER_P_Resume_.pdf) |
-| CI Workflow (new) | [`.github/workflows/ci.yml`](next-app/.github/workflows/ci.yml) |
-| CI Workflow (original) | [`.github/workflows/deploy.yml`](next-app/.github/workflows/deploy.yml) |
 
 ---
 
 ## 🚀 Live Demo
 
-> **Placeholder** — Live URL will be added once deployed to Vercel/custom domain.
-
 | Environment | URL |
 |---|---|
-| Production | *(pending deployment — update this link once live)* |
+| Production (Vercel) | [https://portfolio-marvel-sam.vercel.app](https://portfolio-marvel-sam.vercel.app) |
 | Local Dev | `http://localhost:3000` |
 
 ---
